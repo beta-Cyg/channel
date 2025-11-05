@@ -1,0 +1,202 @@
+{
+    tool_target_atomic_test_linux_x86_64_cxx = {
+        program = "/usr/bin/g++-13",
+        toolchain_info = {
+            cachekey = "gcc-13_arch_x86_64_plat_linux",
+            plat = "linux",
+            name = "gcc-13",
+            arch = "x86_64"
+        },
+        toolname = "gxx"
+    },
+    tool_target_mutex_test_linux_x86_64_ld = {
+        program = "/usr/bin/g++-13",
+        toolchain_info = {
+            cachekey = "gcc-13_arch_x86_64_plat_linux",
+            plat = "linux",
+            name = "gcc-13",
+            arch = "x86_64"
+        },
+        toolname = "gxx"
+    },
+    yasm_arch_x86_64_plat_linux = {
+        __checked = true,
+        __global = true,
+        plat = "linux",
+        arch = "x86_64"
+    },
+    clang_arch_x86_64_plat_linux = {
+        plat = "linux",
+        __global = true,
+        arch = "x86_64"
+    },
+    rust_arch_x86_64_plat_linux = {
+        __checked = true,
+        __global = true,
+        plat = "linux",
+        arch = "x86_64"
+    },
+    cross_arch_x86_64_plat_linux = {
+        __checked = false,
+        __global = true,
+        plat = "linux",
+        arch = "x86_64"
+    },
+    zig_arch_x86_64_plat_linux = {
+        plat = "linux",
+        __global = true,
+        arch = "x86_64"
+    },
+    envs_arch_x86_64_plat_linux = {
+        __checked = true,
+        __global = true,
+        plat = "linux",
+        arch = "x86_64"
+    },
+    tool_target_threadpool_test_linux_x86_64_ld = {
+        program = "/usr/bin/g++-13",
+        toolchain_info = {
+            cachekey = "gcc-13_arch_x86_64_plat_linux",
+            plat = "linux",
+            name = "gcc-13",
+            arch = "x86_64"
+        },
+        toolname = "gxx"
+    },
+    tool_target_single_thread_test_linux_x86_64_ld = {
+        program = "/usr/bin/g++-13",
+        toolchain_info = {
+            cachekey = "gcc-13_arch_x86_64_plat_linux",
+            plat = "linux",
+            name = "gcc-13",
+            arch = "x86_64"
+        },
+        toolname = "gxx"
+    },
+    tool_target_atomic_test_linux_x86_64_ld = {
+        program = "/usr/bin/g++-13",
+        toolchain_info = {
+            cachekey = "gcc-13_arch_x86_64_plat_linux",
+            plat = "linux",
+            name = "gcc-13",
+            arch = "x86_64"
+        },
+        toolname = "gxx"
+    },
+    tool_target_single_thread_test_linux_x86_64_cxx = {
+        program = "/usr/bin/g++-13",
+        toolchain_info = {
+            cachekey = "gcc-13_arch_x86_64_plat_linux",
+            plat = "linux",
+            name = "gcc-13",
+            arch = "x86_64"
+        },
+        toolname = "gxx"
+    },
+    fasm_arch_x86_64_plat_linux = {
+        __checked = true,
+        __global = true,
+        plat = "linux",
+        arch = "x86_64"
+    },
+    swift_arch_x86_64_plat_linux = {
+        __checked = true,
+        __global = true,
+        plat = "linux",
+        arch = "x86_64"
+    },
+    fpc_arch_x86_64_plat_linux = {
+        __checked = true,
+        __global = true,
+        plat = "linux",
+        arch = "x86_64"
+    },
+    gfortran_arch_x86_64_plat_linux = {
+        __checked = true,
+        __global = true,
+        plat = "linux",
+        arch = "x86_64"
+    },
+    go_arch_x86_64_plat_linux = {
+        __checked = true,
+        __global = true,
+        plat = "linux",
+        arch = "x86_64"
+    },
+    tool_target_test_linux_x86_64_cxx = {
+        program = "/usr/bin/g++-13",
+        toolchain_info = {
+            cachekey = "gcc-13_arch_x86_64_plat_linux",
+            plat = "linux",
+            name = "gcc-13",
+            arch = "x86_64"
+        },
+        toolname = "gxx"
+    },
+    tool_target_mutex_test_linux_x86_64_cxx = {
+        program = "/usr/bin/g++-13",
+        toolchain_info = {
+            cachekey = "gcc-13_arch_x86_64_plat_linux",
+            plat = "linux",
+            name = "gcc-13",
+            arch = "x86_64"
+        },
+        toolname = "gxx"
+    },
+    nasm_arch_x86_64_plat_linux = {
+        __checked = true,
+        __global = true,
+        plat = "linux",
+        arch = "x86_64"
+    },
+    tool_target_threadpool_test_linux_x86_64_cxx = {
+        program = "/usr/bin/g++-13",
+        toolchain_info = {
+            cachekey = "gcc-13_arch_x86_64_plat_linux",
+            plat = "linux",
+            name = "gcc-13",
+            arch = "x86_64"
+        },
+        toolname = "gxx"
+    },
+    gcc_arch_x86_64_plat_linux = {
+        __checked = {
+            program = "/usr/bin/gcc",
+            name = "gcc"
+        },
+        __global = true,
+        plat = "linux",
+        arch = "x86_64"
+    },
+    tool_target_test_linux_x86_64_ld = {
+        program = "/usr/bin/g++-13",
+        toolchain_info = {
+            cachekey = "gcc-13_arch_x86_64_plat_linux",
+            plat = "linux",
+            name = "gcc-13",
+            arch = "x86_64"
+        },
+        toolname = "gxx"
+    },
+    ["gcc-13_arch_x86_64_plat_linux"] = {
+        __checked = {
+            program = "/usr/bin/gcc-13",
+            name = "gcc"
+        },
+        __global = true,
+        plat = "linux",
+        arch = "x86_64"
+    },
+    nim_arch_x86_64_plat_linux = {
+        __checked = false,
+        __global = true,
+        plat = "linux",
+        arch = "x86_64"
+    },
+    cuda_arch_x86_64_plat_linux = {
+        __checked = true,
+        __global = true,
+        plat = "linux",
+        arch = "x86_64"
+    }
+}
